@@ -1,12 +1,13 @@
 // The links and materials remain accessible without JavaScript.
 const menu = document.querySelector('#nav');
 const toggle = document.querySelector('#toggle');
-const narrow = matchMedia('(max-width:1160px)');
+const menuLabels = {en:["Menu ☰","Close ×"], de:["Menü ☰","Schließen ×"], "pt-BR":["Menu ☰","Fechar ×"]};
+const narrow = matchMedia('(max-width:1280px)');
 function setMenu(open = false) {
   toggle.hidden = !narrow.matches;
   menu.hidden = narrow.matches && !open;
   toggle.setAttribute('aria-expanded', String(open));
-  toggle.textContent = open ? 'Close ×' : 'Menu ☰';
+  toggle.textContent = menuLabels[document.documentElement.lang][Number(open)];
 }
 setMenu();
 narrow.addEventListener('change', () => setMenu());
@@ -120,3 +121,41 @@ function restart(){cancelAnimationFrame(frame);render(0);}
 motion.addEventListener('change',restart);
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;restart()}).observe(canvas);
 restart();
+
+// Keep English available even when scripts or browser storage are disabled.
+if (typeof titanTranslations !== 'undefined') {
+  const language = document.querySelector('#language');
+  const storageKey = 'titan26.language';
+  const fields = [];
+  for (const attr of ['', 'aria-label', 'alt', 'content']) {
+    const marker = attr ? 'data-i18n-' + attr : 'data-i18n';
+    for (const node of document.querySelectorAll('[' + marker + ']')) {
+      const key = node.getAttribute(marker);
+      const english = attr ? node.getAttribute(attr) : node.textContent;
+      fields.push({node, attr, key, english});
+    }
+  }
+  function showLanguage(code) {
+    if (!['en','de','pt-BR'].includes(code)) code = 'en';
+    const section = [...document.querySelectorAll('main section')].find(
+      el => el.getBoundingClientRect().bottom > 85 && el.getBoundingClientRect().top <= 85
+    );
+    const before = section?.getBoundingClientRect().top;
+    document.documentElement.lang = language.value = code;
+    for (const {node, attr, key, english} of fields) {
+      const value = titanTranslations[key]?.[code] ?? english;
+      if (attr) node.setAttribute(attr, value);
+      else node.textContent = value;
+    }
+    setMenu(narrow.matches && !menu.hidden);
+    if (section) window.scrollBy({top:section.getBoundingClientRect().top - before, behavior:'instant'});
+  }
+  language.parentElement.hidden = false;
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch {}
+  showLanguage(saved);
+  language.addEventListener('change', () => {
+    showLanguage(language.value);
+    try { localStorage.setItem(storageKey, language.value); } catch {}
+  });
+}

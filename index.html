@@ -3,175 +3,195 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TITAN’26 | Connected mobility and automation</title>
-  <meta name="description" content="Explore TITAN’26 workshops in Brazil and Germany, download workshop presentations and run Python exercises on wireless communication.">
+  <title data-i18n="0">TITAN’26 | Connected mobility and automation</title>
+  <meta name="description" content="Explore TITAN’26 workshops in Brazil and Germany, download workshop presentations and run Python exercises on wireless communication." data-i18n-content="1">
   <link rel="stylesheet" href="style.css">
+  <script defer src="translations.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body id="top">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="2">Skip to content</a>
 <header><div class="wrap bar">
-  <a class="brand" href="#top" aria-label="TITAN’26 home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TITAN<span>’26</span></a>
+  <a class="brand" href="#top" aria-label="TITAN’26 home" data-i18n-aria-label="3"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TITAN<span>’26</span></a>
   <button id="toggle" aria-expanded="false" aria-controls="nav" hidden>Menu ☰</button>
-  <nav id="nav" aria-label="Main">
-    <a href="#about">About</a><a href="#workshops">Workshops</a><a href="#resources">Materials</a><a href="#practice">Exercises</a><a href="#results">Results</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#partners">Partners</a>
+  <nav id="nav" aria-label="Main" data-i18n-aria-label="4">
+    <a href="#about" data-i18n="5">About</a><a href="#workshops" data-i18n="6">Workshops</a><a href="#resources" data-i18n="7">Materials</a><a href="#practice" data-i18n="8">Exercises</a><a href="#results" data-i18n="9">Results</a><a href="#publications" data-i18n="10">Publications</a><a href="#team" data-i18n="11">Team</a><a href="#partners" data-i18n="12">Partners</a>
     <a class="repo" href="https://github.com/HSHL-DAAD/titan26">GitHub ↗</a>
   </nav>
+  <label class="locale" hidden><span aria-hidden="true">🌐</span>
+    <select id="language" aria-label="Language" data-i18n-aria-label="13">
+      <option lang="en" value="en">English</option>
+      <option lang="de" value="de">Deutsch</option>
+      <option lang="pt-BR" value="pt-BR">Português (Brasil)</option>
+    </select>
+  </label>
 </div></header>
 <main id="main">
 <div class="hero">
   <div class="wrap intro">
     <div class="copy">
-      <div class="label">Germany &nbsp; / &nbsp; Brazil &nbsp; · &nbsp; June – December 2026</div>
+      <div class="label" data-i18n="14">Germany   /   Brazil   ·   June – December 2026</div>
       <h1>TITAN<span>’26</span></h1>
-      <p class="lead">Teaching Innovation in Transportation and Automation Network</p>
-      <p>How do vehicles exchange information and make decisions on the road? Explore connected mobility through workshops, lectures and Python simulations.</p>
-      <div class="actions"><a class="btn" href="#resources">Explore materials ↓</a><a class="btn outline" href="#workshops">View workshops</a></div>
+      <p class="lead" data-i18n="15">Teaching Innovation in Transportation and Automation Network</p>
+      <p data-i18n="16">How do vehicles exchange information and make decisions on the road? Explore connected mobility through workshops, lectures and Python simulations.</p>
+      <div class="actions"><a class="btn" href="#resources" data-i18n="17">Explore materials ↓</a><a class="btn outline" href="#workshops" data-i18n="18">View workshops</a></div>
     </div>
     <canvas aria-hidden="true" width="1300" height="1060"></canvas>
   </div>
 </div>
 <section id="about" class="wrap split">
-  <div><div class="label">About the project</div><h2>Connected mobility across borders</h2></div>
-  <div><p>TITAN’26 brings together Hochschule Hamm-Lippstadt (HSHL), Universidade de Brasília (UnB) and Universidade Federal do Ceará (UFC). The partners combine face-to-face workshops at HSHL and UnB with online teaching involving UFC.</p>
-  <p>Students explore how sensors, networks and control systems work together. The teaching focuses on safety, reliability, robustness and sustainability, with materials that instructors can reuse and adapt for future courses.</p>
-  <a href="https://www.hshl.de/forschung-unternehmen/forschungsprojekte/titan26/">Project details and contacts at HSHL ↗</a></div>
+  <div><div class="label" data-i18n="19">About the project</div><h2 data-i18n="20">Connected mobility across borders</h2></div>
+  <div><p data-i18n="21">TITAN’26 brings together Hochschule Hamm-Lippstadt (HSHL), Universidade de Brasília (UnB) and Universidade Federal do Ceará (UFC). The partners combine face-to-face workshops at HSHL and UnB with online teaching involving UFC.</p>
+  <p data-i18n="22">Students explore how sensors, networks and control systems work together. The teaching focuses on safety, reliability, robustness and sustainability, with materials that instructors can reuse and adapt for future courses.</p>
+  <a href="https://www.hshl.de/forschung-unternehmen/forschungsprojekte/titan26/" data-i18n="23">Project details and contacts at HSHL ↗</a></div>
 </section>
 <div class="tint"><section class="wrap" id="workshops">
-  <div class="label">International exchange</div><h2>Workshops</h2>
-  <div class="pair">
-    <article><div class="meta">Brasília, Brazil · 23–25 September 2026</div>
-      <h3>Introduction to Tensor Modeling</h3>
-      <p>The UnB workshop module covered multidimensional data, tensor decompositions, wireless communications and sensor arrays. André L. F. de Almeida and Gilderlan T. de Araújo led the tutorial.</p>
-      <a href="materials/flyers/Flyer_Tensor_Modeling_UNB_2026_EN.pdf">UnB workshop flyer (PDF) ↗</a></article>
-    <article><div class="meta">Lippstadt, Germany · 26–27 October 2026</div>
-      <h3>Connected &amp; Autonomous Mobility</h3>
-      <p>The HSHL workshop linked vehicle communication, perception and control with network reliability and security. The programme included optional practical support for the simulation exercises.</p>
-      <a href="materials/flyers/TITAN26_Workshop_Flyer_26-27_Oct_2026.pdf">HSHL workshop flyer (PDF) ↗</a></article>
+  <div class="label" data-i18n="24">International exchange</div><h2 data-i18n="6">Workshops</h2>
+  <div class="events">
+    <article>
+      <div class="meta" data-i18n="25">HSHL · Germany</div>
+      <time datetime="2026-07-27" data-i18n="26">27–29 July 2026</time>
+      <h3 data-i18n="27">Tensor Modeling at HSHL</h3>
+      <p data-i18n="28">The first TITAN’26 workshop at HSHL welcomed participants mainly from UFC. The tutorial introduced tensor modeling and its applications in communications and sensor array processing.</p>
+      <a download href="materials/flyers/Flyer_tensor_modeling.pdf" aria-label="Download July flyer (PDF)" data-i18n-aria-label="29" data-i18n="30">Download flyer (PDF) ↓</a>
+    </article>
+    <article>
+      <div class="meta" data-i18n="31">UnB · Brasília, Brazil</div>
+      <time datetime="2026-09-23" data-i18n="32">23–25 September 2026</time>
+      <h3 data-i18n="33">Tensor Modeling at UnB</h3>
+      <p data-i18n="34">Both Brazilian partners, UnB and UFC, took part in the workshop in Brasília. André L. F. de Almeida and Gilderlan T. de Araújo led a tutorial on tensor decompositions, wireless communications and sensor arrays.</p>
+      <a download href="materials/flyers/Flyer_Tensor_Modeling_UNB_2026_EN.pdf" aria-label="Download September flyer (PDF)" data-i18n-aria-label="35" data-i18n="30">Download flyer (PDF) ↓</a>
+    </article>
+    <article>
+      <div class="meta" data-i18n="36">HSHL · Lippstadt, Germany</div>
+      <time datetime="2026-10-26" data-i18n="37">26–27 October 2026</time>
+      <h3 data-i18n="38">Connected and Autonomous Mobility</h3>
+      <p data-i18n="39">The second TITAN’26 workshop at HSHL welcomed participants mainly from UnB. Sessions explored vehicle communication, perception and control, as well as network reliability and security.</p>
+      <a download href="materials/flyers/TITAN26_Workshop_Flyer_26-27_Oct_2026.pdf" aria-label="Download October flyer (PDF)" data-i18n-aria-label="40" data-i18n="30">Download flyer (PDF) ↓</a>
+    </article>
   </div>
-  <p class="archive">Also in the flyer archive &nbsp; <a href="materials/flyers/Flyer_tensor_modeling.pdf">Tensor modeling tutorial · 27–29 July 2026 (PDF) ↗</a></p>
 </section></div>
 <section class="wrap" id="resources">
-  <div class="label">Learning materials</div><h2>TITAN’26 Workshop Presentations</h2>
-  <div class="filters" hidden aria-label="Filter presentations" role="group">
-    <button data-filter="all" aria-pressed="true">All presentations</button>
-    <button data-filter="brazil" aria-pressed="false">Brazil</button>
-    <button data-filter="germany" aria-pressed="false">Germany</button>
+  <div class="label" data-i18n="41">Learning materials</div><h2 data-i18n="42">TITAN’26 Workshop Presentations</h2>
+  <div class="filters" hidden aria-label="Filter presentations" role="group" data-i18n-aria-label="43">
+    <button data-filter="all" aria-pressed="true" data-i18n="44">All presentations</button>
+    <button data-filter="brazil" aria-pressed="false" data-i18n="45">Brazil</button>
+    <button data-filter="germany" aria-pressed="false" data-i18n="46">Germany</button>
   </div>
   <div class="lectures">
     <div class="lecture" data-country="brazil">
-      <div><a href="materials/presentations/brazil/TITAN26_Tensor_Course_Andre_Gilderlan.pdf">Introduction to Tensor Modeling</a><small>André L. F. de Almeida &amp; Gilderlan T. de Araújo · 171 pages</small></div>
-      <a class="download" href="materials/presentations/brazil/TITAN26_Tensor_Course_Andre_Gilderlan.pdf" download aria-label="Download Introduction to Tensor Modeling PDF">PDF ↓</a>
+      <div><a href="materials/presentations/brazil/TITAN26_Tensor_Course_Andre_Gilderlan.pdf" data-i18n="47">Introduction to Tensor Modeling</a><small>André L. F. de Almeida &amp; Gilderlan T. de Araújo · 171 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/brazil/TITAN26_Tensor_Course_Andre_Gilderlan.pdf" download aria-label="Download Introduction to Tensor Modeling PDF" data-i18n-aria-label="49">PDF ↓</a>
     </div>
     <div class="lecture" data-country="germany">
-      <div><a href="materials/presentations/germany/TITAN26_Fernando_Networks.pdf">Fundamentals of Computer Networks for Connected Mobility</a><small>Fernando William Cruz · 32 pages</small></div>
-      <a class="download" href="materials/presentations/germany/TITAN26_Fernando_Networks.pdf" download aria-label="Download Fundamentals of Computer Networks for Connected Mobility PDF">PDF ↓</a>
+      <div><a href="materials/presentations/germany/TITAN26_Fernando_Networks.pdf" data-i18n="50">Fundamentals of Computer Networks for Connected Mobility</a><small>Fernando William Cruz · 32 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/germany/TITAN26_Fernando_Networks.pdf" download aria-label="Download Fundamentals of Computer Networks for Connected Mobility PDF" data-i18n-aria-label="51">PDF ↓</a>
     </div>
     <div class="lecture" data-country="germany">
-      <div><a href="materials/presentations/germany/TITAN26_Kevin_V2X_Communications.pdf">V2X Communications</a><small>Kevin Herman Muraro Gularte · 36 pages</small></div>
-      <a class="download" href="materials/presentations/germany/TITAN26_Kevin_V2X_Communications.pdf" download aria-label="Download V2X Communications PDF">PDF ↓</a>
+      <div><a href="materials/presentations/germany/TITAN26_Kevin_V2X_Communications.pdf" data-i18n="52">V2X Communications</a><small>Kevin Herman Muraro Gularte · 36 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/germany/TITAN26_Kevin_V2X_Communications.pdf" download aria-label="Download V2X Communications PDF" data-i18n-aria-label="53">PDF ↓</a>
     </div>
     <div class="lecture" data-country="germany">
-      <div><a href="materials/presentations/germany/TITAN26_Autonomous_Vehicles.pdf">Autonomous Vehicles — Perception, Localization and Planning</a><small>Kevin Herman Muraro Gularte · 38 pages</small></div>
-      <a class="download" href="materials/presentations/germany/TITAN26_Autonomous_Vehicles.pdf" download aria-label="Download Autonomous Vehicles — Perception, Localization and Planning PDF">PDF ↓</a>
+      <div><a href="materials/presentations/germany/TITAN26_Autonomous_Vehicles.pdf" data-i18n="54">Autonomous Vehicles — Perception, Localization and Planning</a><small>Kevin Herman Muraro Gularte · 38 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/germany/TITAN26_Autonomous_Vehicles.pdf" download aria-label="Download Autonomous Vehicles — Perception, Localization and Planning PDF" data-i18n-aria-label="55">PDF ↓</a>
     </div>
     <div class="lecture" data-country="germany">
-      <div><a href="materials/presentations/germany/TITAN26_Felipe_Mechatronics.pdf">Mechatronic Systems, Modeling and Control</a><small>Felipe Ofugi Hara · 36 pages</small></div>
-      <a class="download" href="materials/presentations/germany/TITAN26_Felipe_Mechatronics.pdf" download aria-label="Download Mechatronic Systems, Modeling and Control PDF">PDF ↓</a>
+      <div><a href="materials/presentations/germany/TITAN26_Felipe_Mechatronics.pdf" data-i18n="56">Mechatronic Systems, Modeling and Control</a><small>Felipe Ofugi Hara · 36 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/germany/TITAN26_Felipe_Mechatronics.pdf" download aria-label="Download Mechatronic Systems, Modeling and Control PDF" data-i18n-aria-label="57">PDF ↓</a>
     </div>
     <div class="lecture" data-country="germany">
-      <div><a href="materials/presentations/germany/TITAN26_Kevin_03_Reliability_Security.pdf">Communication Reliability, Security and Applications</a><small>Kevin Herman Muraro Gularte · 74 pages</small></div>
-      <a class="download" href="materials/presentations/germany/TITAN26_Kevin_03_Reliability_Security.pdf" download aria-label="Download Communication Reliability, Security and Applications PDF">PDF ↓</a>
+      <div><a href="materials/presentations/germany/TITAN26_Kevin_03_Reliability_Security.pdf" data-i18n="58">Communication Reliability, Security and Applications</a><small>Kevin Herman Muraro Gularte · 74 <span data-i18n="48">pages</span></small></div>
+      <a class="download" href="materials/presentations/germany/TITAN26_Kevin_03_Reliability_Security.pdf" download aria-label="Download Communication Reliability, Security and Applications PDF" data-i18n-aria-label="59">PDF ↓</a>
     </div>
   </div>
 </section>
 <div class="dark"><section id="practice" class="wrap">
-  <div class="label">Practical exercises</div><h2>Simulate a wireless link</h2>
-  <p>Start with the student guide. Download the package, extract it and follow its README to install NumPy and Matplotlib. Python 3.10 or later is recommended. Both exercises run offline once installed.</p>
-  <div class="actions"><a class="btn" download href="exercises/TITAN26_Practical_Exercises.zip">Download Python package ↓</a><a class="btn outline" href="exercises/TITAN26_Practical_Exercises_v1.0/STUDENT_GUIDE.pdf">Student guide (PDF) ↗</a></div>
+  <div class="label" data-i18n="60">Practical exercises</div><h2 data-i18n="61">Simulate a wireless link</h2>
+  <p data-i18n="62">Start with the student guide. Download the package, extract it and follow its README to install NumPy and Matplotlib. Python 3.10 or later is recommended. Both exercises run offline once installed.</p>
+  <div class="actions"><a class="btn" download href="exercises/TITAN26_Practical_Exercises.zip" data-i18n="63">Download Python package ↓</a><a class="btn outline" href="exercises/TITAN26_Practical_Exercises_v1.0/STUDENT_GUIDE.pdf" data-i18n="64">Student guide (PDF) ↗</a></div>
   <div class="pair">
-    <article><h3>Bit error rate and fading</h3><p>Compare simulated and theoretical bit error rates for BPSK with additive noise and Rayleigh fading.</p>
-    <a download href="exercises/TITAN26_Practical_Exercises_v1.0/exercise_01_ber.py">Python script ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.csv">Data (CSV) ↓</a></article>
-    <article><h3>Packet delivery under interference</h3><p>Change the interference level and compare two radio options. Explore when a stronger signal helps a packet arrive intact.</p>
-    <a download href="exercises/TITAN26_Practical_Exercises_v1.0/exercise_02_interference.py">Python script ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_interference.csv">Data (CSV) ↓</a></article>
+    <article><h3 data-i18n="65">Bit error rate and fading</h3><p data-i18n="66">Compare simulated and theoretical bit error rates for BPSK with additive noise and Rayleigh fading.</p>
+    <a download href="exercises/TITAN26_Practical_Exercises_v1.0/exercise_01_ber.py" data-i18n="67">Python script ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.csv" data-i18n="68">Data (CSV) ↓</a></article>
+    <article><h3 data-i18n="69">Packet delivery under interference</h3><p data-i18n="70">Change the interference level and compare two radio options. Explore when a stronger signal helps a packet arrive intact.</p>
+    <a download href="exercises/TITAN26_Practical_Exercises_v1.0/exercise_02_interference.py" data-i18n="67">Python script ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_interference.csv" data-i18n="68">Data (CSV) ↓</a></article>
   </div>
-  <details><summary>Package contents and teaching notes</summary>
-    <p>The full ZIP includes suggested answers and an optional assessment rubric. Try the exercises before consulting the answers.</p>
-    <a href="exercises/TITAN26_Practical_Exercises_v1.0/SOLUTIONS.pdf">Suggested solutions (PDF)</a> · <a href="exercises/TITAN26_Practical_Exercises_v1.0/ASSESSMENT_RUBRIC.pdf">Assessment rubric (PDF)</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/requirements.txt">Dependencies ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/README.md">Setup instructions ↓</a>
+  <details><summary data-i18n="71">Package contents and teaching notes</summary>
+    <p data-i18n="72">The full ZIP includes suggested answers and an optional assessment rubric. Try the exercises before consulting the answers.</p>
+    <a href="exercises/TITAN26_Practical_Exercises_v1.0/SOLUTIONS.pdf" data-i18n="73">Suggested solutions (PDF)</a> · <a href="exercises/TITAN26_Practical_Exercises_v1.0/ASSESSMENT_RUBRIC.pdf" data-i18n="74">Assessment rubric (PDF)</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/requirements.txt" data-i18n="75">Dependencies ↓</a> · <a download href="exercises/TITAN26_Practical_Exercises_v1.0/README.md" data-i18n="76">Setup instructions ↓</a>
   </details>
 </section></div>
 <section class="wrap" id="results">
-  <div class="label">Project results</div><h2>Educational outputs</h2>
-  <p>The six presentations and two practical exercises form a teaching collection for connected mobility. The graphs below show results from simplified classroom models. They do not predict the performance of a deployed vehicle network.</p>
+  <div class="label" data-i18n="77">Project results</div><h2 data-i18n="78">Educational outputs</h2>
+  <p data-i18n="79">The six presentations and two practical exercises form a teaching collection for connected mobility. The graphs below show results from simplified classroom models. They do not predict the performance of a deployed vehicle network.</p>
   <div class="charts">
-    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.png" alt="Bit errors decrease more slowly under Rayleigh fading than in additive noise.">Bit error rate ↗</a>
-    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_sinr.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_sinr.png" alt="Option B retains a better signal-to-interference-plus-noise ratio as interference rises.">Signal quality ↗</a>
-    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_pdr.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_pdr.png" alt="Selecting the higher SINR improves packet delivery in part of the simulated range.">Packet delivery ↗</a>
+    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_01_ber.png" alt="Bit errors decrease more slowly under Rayleigh fading than in additive noise." data-i18n-alt="80"><span data-i18n="81">Bit error rate ↗</span></a>
+    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_sinr.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_sinr.png" alt="Option B retains a better signal-to-interference-plus-noise ratio as interference rises." data-i18n-alt="82"><span data-i18n="83">Signal quality ↗</span></a>
+    <a href="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_pdr.png"><img loading="lazy" src="exercises/TITAN26_Practical_Exercises_v1.0/results/exercise_02_pdr.png" alt="Selecting the higher SINR improves packet delivery in part of the simulated range." data-i18n-alt="84"><span data-i18n="85">Packet delivery ↗</span></a>
   </div>
   <!-- Add approved final reports here. -->
 </section>
 <div class="tint"><section class="wrap" id="publications">
-  <div class="label">Scientific publications</div>
-  <h2>Related research</h2>
+  <div class="label" data-i18n="86">Scientific publications</div>
+  <h2 data-i18n="87">Related research</h2>
   <!-- Copy one paper article for each additional verified publication. -->
   <article class="paper">
-    <div class="status"><span>Published</span></div>
+    <div class="status"><span data-i18n="88">Published</span></div>
     <div class="citation">
       <h3>Safeguarding the V2X Pathways: Exploring the Cybersecurity Landscape Through Systematic Review</h3>
-      <p class="byline">Kevin Herman Muraro Gularte et al. · <em>IEEE Access</em> · Vol. 12, 2024, pp. 72871–72895</p>
-      <p>This review examines cybersecurity threats and protective measures in vehicle-to-everything (V2X) communications. Published before TITAN’26, it served as background reading for the V2X lecture.</p>
-      <a href="https://doi.org/10.1109/ACCESS.2024.3402946">View paper ↗</a>
+      <p class="byline">Kevin Herman Muraro Gularte et al. · <em>IEEE Access</em> · <span data-i18n="89">Vol. 12, 2024, pp. 72871–72895</span></p>
+      <p data-i18n="90">This review examines cybersecurity threats and protective measures in vehicle-to-everything (V2X) communications. Published before TITAN’26, it served as background reading for the V2X lecture.</p>
+      <a href="https://doi.org/10.1109/ACCESS.2024.3402946" data-i18n="91">View paper ↗</a>
       <details>
-        <summary>All authors</summary>
-        <p>Kevin Herman Muraro Gularte, José Alfredo Ruiz Vargas, João Paulo Javidi da Costa, Antonio Santos da Silva, Giovanni Almeida Santos, Yuming Wang, Christian Alfons Müller, Christoph Lipps, Rafael Timóteo de Sousa Júnior, Walter de Britto Vidal Filho, Philipp Slusallek and Hans Dieter Schotten.</p>
+        <summary data-i18n="92">All authors</summary>
+        <p>Kevin Herman Muraro Gularte, José Alfredo Ruiz Vargas, João Paulo Javidi da Costa, Antonio Santos da Silva, Giovanni Almeida Santos, Yuming Wang, Christian Alfons Müller, Christoph Lipps, Rafael Timóteo de Sousa Júnior, Walter de Britto Vidal Filho, Philipp Slusallek <span data-i18n="93">and</span> Hans Dieter Schotten.</p>
       </details>
     </div>
   </article>
 </section></div>
 <section class="wrap" id="team">
-  <div class="label">Project team</div>
-  <h2>The People Behind TITAN’26</h2>
+  <div class="label" data-i18n="94">Project team</div>
+  <h2 data-i18n="95">The People Behind TITAN’26</h2>
   <div class="cards members">
     <article>
-      <div class="meta">HSHL · Germany</div>
+      <div class="meta" data-i18n="25">HSHL · Germany</div>
       <h3>Prof. Dr.-Ing. João Paulo J. da Costa</h3>
-      <p>Professor at Hochschule Hamm-Lippstadt (HSHL) and Project Coordinator of TITAN’26. Expert in artificial intelligence, signal processing and international academic cooperation. Coordinates collaboration between the German and Brazilian partner institutions.</p>
+      <p data-i18n="96">Professor at Hochschule Hamm-Lippstadt (HSHL) and Project Coordinator of TITAN’26. Expert in artificial intelligence, signal processing and international academic cooperation. Coordinates collaboration between the German and Brazilian partner institutions.</p>
     </article>
     <article>
-      <div class="meta">HSHL · Germany</div>
+      <div class="meta" data-i18n="25">HSHL · Germany</div>
       <h3>Dr. Kevin Herman Muraro Gularte</h3>
-      <p>Research Assistant at HSHL and Project Manager of TITAN’26. Coordinates project activities. Delivered lectures on V2X communications, autonomous vehicles, communication reliability and cybersecurity.</p>
+      <p data-i18n="97">Research Assistant at HSHL and Project Manager of TITAN’26. Coordinates project activities. Delivered lectures on V2X communications, autonomous vehicles, communication reliability and cybersecurity.</p>
     </article>
     <article>
-      <div class="meta">UnB · Brazil</div>
+      <div class="meta" data-i18n="98">UnB · Brazil</div>
       <h3>Prof. Dr. Fernando William Cruz</h3>
-      <p>Professor at the University of Brasília (UnB). Presented the fundamentals of computer networks and applications in connected mobility at the international workshop at HSHL.</p>
+      <p data-i18n="99">Professor at the University of Brasília (UnB). Presented the fundamentals of computer networks and applications in connected mobility at the international workshop at HSHL.</p>
     </article>
     <article>
-      <div class="meta">UnB · Brazil</div>
+      <div class="meta" data-i18n="98">UnB · Brazil</div>
       <h3>Felipe Ofugi Hara, M.Sc.</h3>
-      <p>Doctoral candidate in Mechatronic Systems at UnB. Presented the fundamentals of mechatronic systems, modeling and control for autonomous mobility at the HSHL workshop.</p>
+      <p data-i18n="100">Doctoral candidate in Mechatronic Systems at UnB. Presented the fundamentals of mechatronic systems, modeling and control for autonomous mobility at the HSHL workshop.</p>
     </article>
     <article>
-      <div class="meta">UFC · Brazil</div>
+      <div class="meta" data-i18n="101">UFC · Brazil</div>
       <h3>Prof. Dr. André L. F. de Almeida</h3>
-      <p>Full Professor at the Federal University of Ceará (UFC). Specializes in multilinear signal processing and wireless communications. Co-taught the intensive tutorial on tensor modeling and sensor array processing.</p>
+      <p data-i18n="102">Full Professor at the Federal University of Ceará (UFC). Specializes in multilinear signal processing and wireless communications. Co-taught the intensive tutorial on tensor modeling and sensor array processing.</p>
     </article>
     <article>
-      <div class="meta">IFCE / UFC · Brazil</div>
+      <div class="meta" data-i18n="103">IFCE / UFC · Brazil</div>
       <h3>Prof. Dr. Gilderlan T. de Araújo</h3>
-      <p>Professor at IFCE and Senior Researcher at LASP/UFC. Specializes in tensor processing and channel estimation. Co-taught the intensive tutorial on tensor modeling for wireless communications.</p>
+      <p data-i18n="104">Professor at IFCE and Senior Researcher at LASP/UFC. Specializes in tensor processing and channel estimation. Co-taught the intensive tutorial on tensor modeling for wireless communications.</p>
     </article>
     <article>
-      <div class="meta">HSHL · Germany</div>
+      <div class="meta" data-i18n="25">HSHL · Germany</div>
       <h3>MD Sayem</h3>
-      <p>Student Assistant at Hochschule Hamm-Lippstadt (HSHL). Designed and implemented the TITAN’26 website and organized the GitHub repository, educational materials and Python simulation resources.</p>
+      <p data-i18n="105">Student Assistant at Hochschule Hamm-Lippstadt (HSHL). Designed and implemented the TITAN’26 website and organized the GitHub repository, educational materials and Python simulation resources.</p>
     </article>
   </div>
-  <p class="contacts">HSHL project contacts &nbsp; <a href="mailto:joaopaulo.dacosta@hshl.de">Prof. Dr.-Ing. João Paulo J. da Costa</a> and <a href="mailto:kevin.muraro@hshl.de">Dr. Kevin Herman Muraro Gularte</a></p>
+  <p class="contacts"><span data-i18n="106">HSHL project contacts</span> <a href="mailto:joaopaulo.dacosta@hshl.de">Prof. Dr.-Ing. João Paulo J. da Costa</a> <span data-i18n="93">and</span> <a href="mailto:kevin.muraro@hshl.de">Dr. Kevin Herman Muraro Gularte</a></p>
 </section>
 <div class="tint"><section class="wrap" id="partners">
-  <div class="label">Academic cooperation</div><h2>Institutional partners</h2>
+  <div class="label" data-i18n="107">Academic cooperation</div><h2 data-i18n="108">Institutional partners</h2>
   <div class="logos">
     <a href="https://www.hshl.de/"><img src="assets/logos/hshl.png" alt="">Hochschule Hamm-Lippstadt</a>
     <a href="https://www.unb.br/"><img src="assets/logos/unb.png" alt="">Universidade de Brasília</a>
@@ -180,11 +200,11 @@
   </div>
 </section></div>
 <section class="wrap split funding">
-  <div><h2>Funding</h2><p>The German Academic Exchange Service (DAAD) supports TITAN’26 through HAW.International – Short-term Activities 2026 with funds from the German Federal Ministry of Research, Technology and Space (BMFTR).</p>
-  <small>Funding reference 57861653</small></div>
+  <div><h2 data-i18n="109">Funding</h2><p data-i18n="110">The German Academic Exchange Service (DAAD) supports TITAN’26 through HAW.International – Short-term Activities 2026 with funds from the German Federal Ministry of Research, Technology and Space (BMFTR).</p>
+  <small data-i18n="111">Funding reference 57861653</small></div>
   <div class="logos"><img src="assets/logos/daad.png" alt="DAAD"><img src="assets/logos/bmftr.png" alt="BMFTR"></div>
 </section>
 </main>
-<footer><div class="wrap bar"><strong>TITAN’26</strong><a href="https://github.com/HSHL-DAAD/titan26">GitHub repository ↗</a><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar"><strong>TITAN’26</strong><a href="https://github.com/HSHL-DAAD/titan26" data-i18n="112">GitHub repository ↗</a><a href="#top" data-i18n="113">Back to top ↑</a></div></footer>
 </body>
 </html>
