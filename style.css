@@ -51,7 +51,6 @@ h3{font-size:24px;line-height:1.25}
 article{border:1px solid var(--line);border-radius:12px;background:white;padding:32px;display:flex;flex-direction:column;align-items:flex-start}
 .meta{letter-spacing:.07em;margin-bottom:18px}
 article>a{margin-top:auto}
-.archive{margin:24px 0 0;font-size:15px}
 button{color:var(--ink);background:white;line-height:1.5;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
 button:hover,.download:hover{background:#e2f5f4}
 button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
@@ -73,7 +72,7 @@ summary{cursor:pointer;font-weight:600;margin-bottom:14px}
 .funding img{height:140px;max-width:100%}
 footer a{color:white;font-size:14px}
 [hidden]{display:none!important}
-@media(max-width:1160px){
+@media(max-width:1280px){
   header{position:relative}.bar{flex-wrap:wrap;gap:10px;padding:12px 0}
   nav{flex-wrap:wrap;width:100%;padding-bottom:12px}
 }
@@ -127,4 +126,30 @@ canvas{-webkit-mask-image:radial-gradient(ellipse closest-side,#000 70%,transpar
   .cards article,.citation{padding:20px}
   .citation h3{font-size:20px}
   .cards{gap:14px}
+}
+
+/* Workshops and language selection */
+.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.events article{padding:clamp(20px,2vw,30px)}
+.events .meta{margin-bottom:5px}
+.events time{font-weight:600;font-size:15px;margin-bottom:20px}
+.events a{font-size:15px;padding-top:8px}
+.locale{display:flex;align-items:center;border:1px solid #b7ccd9;border-radius:6px;padding-left:9px}
+.locale select{border:0;background:white;color:var(--ink);padding:10px 3px;font:600 14px 'Segoe UI',Arial,sans-serif;cursor:pointer;border-radius:6px}
+body{overflow-wrap:anywhere}
+@media(min-width:1281px){
+  header nav{gap:14px;font-size:14px}
+  header .bar{gap:12px}
+}
+@media(max-width:1280px){
+  #nav{order:4}
+  .locale{margin-left:auto;order:2}
+  #toggle{order:3}
+}
+@media(max-width:940px){.events{grid-template-columns:1fr}}
+@media(max-width:540px){
+  header .bar{display:grid;grid-template-columns:1fr auto;gap:8px}
+  .locale{grid-column:1/-1;grid-row:2;margin:0;justify-self:start}
+  #toggle{grid-column:2;grid-row:1}
+  #nav{grid-column:1/-1}
 }
