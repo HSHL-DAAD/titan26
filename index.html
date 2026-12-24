@@ -18,13 +18,18 @@
     <a href="#about" data-i18n="5">About</a><a href="#workshops" data-i18n="6">Workshops</a><a href="#resources" data-i18n="7">Materials</a><a href="#practice" data-i18n="8">Exercises</a><a href="#results" data-i18n="9">Results</a><a href="#publications" data-i18n="10">Publications</a><a href="#team" data-i18n="11">Team</a><a href="#partners" data-i18n="12">Partners</a>
     <a class="repo" href="https://github.com/HSHL-DAAD/titan26">GitHub ↗</a>
   </nav>
-  <label class="locale" hidden><span aria-hidden="true">🌐</span>
-    <select id="language" aria-label="Language" data-i18n-aria-label="13">
-      <option lang="en" value="en">English</option>
-      <option lang="de" value="de">Deutsch</option>
-      <option lang="pt-BR" value="pt-BR">Português (Brasil)</option>
-    </select>
-  </label>
+  <div class="locale" hidden>
+    <button id="language" type="button" aria-expanded="false" aria-controls="languages">
+      <span class="sr-language" data-i18n="13">Language</span>
+      <span id="current-language" class="flag flag-en" lang="en">English</span>
+      <span aria-hidden="true">▾</span>
+    </button>
+    <div id="languages" hidden>
+      <button type="button" class="flag flag-en" lang="en">English</button>
+      <button type="button" class="flag flag-de" lang="de">Deutsch</button>
+      <button type="button" class="flag flag-pt-BR" lang="pt-BR">Português (Brasil)</button>
+    </div>
+  </div>
 </div></header>
 <main id="main">
 <div class="hero">
@@ -49,21 +54,21 @@
   <div class="label" data-i18n="24">International exchange</div><h2 data-i18n="6">Workshops</h2>
   <div class="events">
     <article>
-      <div class="meta" data-i18n="25">HSHL · Germany</div>
+      <div class="meta flag flag-de" data-i18n="36">HSHL · Lippstadt, Germany</div>
       <time datetime="2026-07-27" data-i18n="26">27–29 July 2026</time>
       <h3 data-i18n="27">Tensor Modeling at HSHL</h3>
       <p data-i18n="28">The first TITAN’26 workshop at HSHL welcomed participants mainly from UFC. The tutorial introduced tensor modeling and its applications in communications and sensor array processing.</p>
       <a download href="materials/flyers/Flyer_tensor_modeling.pdf" aria-label="Download July flyer (PDF)" data-i18n-aria-label="29" data-i18n="30">Download flyer (PDF) ↓</a>
     </article>
     <article>
-      <div class="meta" data-i18n="31">UnB · Brasília, Brazil</div>
+      <div class="meta flag flag-pt-BR" data-i18n="31">UnB · Brasília, Brazil</div>
       <time datetime="2026-09-23" data-i18n="32">23–25 September 2026</time>
       <h3 data-i18n="33">Tensor Modeling at UnB</h3>
       <p data-i18n="34">Both Brazilian partners, UnB and UFC, took part in the workshop in Brasília. André L. F. de Almeida and Gilderlan T. de Araújo led a tutorial on tensor decompositions, wireless communications and sensor arrays.</p>
       <a download href="materials/flyers/Flyer_Tensor_Modeling_UNB_2026_EN.pdf" aria-label="Download September flyer (PDF)" data-i18n-aria-label="35" data-i18n="30">Download flyer (PDF) ↓</a>
     </article>
     <article>
-      <div class="meta" data-i18n="36">HSHL · Lippstadt, Germany</div>
+      <div class="meta flag flag-de" data-i18n="36">HSHL · Lippstadt, Germany</div>
       <time datetime="2026-10-26" data-i18n="37">26–27 October 2026</time>
       <h3 data-i18n="38">Connected and Autonomous Mobility</h3>
       <p data-i18n="39">The second TITAN’26 workshop at HSHL welcomed participants mainly from UnB. Sessions explored vehicle communication, perception and control, as well as network reliability and security.</p>

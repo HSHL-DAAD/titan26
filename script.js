@@ -14,7 +14,7 @@ narrow.addEventListener('change', () => setMenu());
 toggle.onclick = () => setMenu(menu.hidden);
 menu.onclick = () => setMenu();
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && narrow.matches && !menu.hidden) {
+  if (e.key === 'Escape' && document.querySelector('#languages').hidden && narrow.matches && !menu.hidden) {
     setMenu();
     toggle.focus();
   }
@@ -125,6 +125,13 @@ restart();
 // Keep English available even when scripts or browser storage are disabled.
 if (typeof titanTranslations !== 'undefined') {
   const language = document.querySelector('#language');
+  const current = document.querySelector('#current-language');
+  const choices = document.querySelector('#languages');
+  const options = [...choices.children];
+  function expandLanguages(open) {
+    choices.hidden = !open;
+    language.setAttribute('aria-expanded', String(open));
+  }
   const storageKey = 'titan26.language';
   const fields = [];
   for (const attr of ['', 'aria-label', 'alt', 'content']) {
@@ -141,7 +148,16 @@ if (typeof titanTranslations !== 'undefined') {
       el => el.getBoundingClientRect().bottom > 85 && el.getBoundingClientRect().top <= 85
     );
     const before = section?.getBoundingClientRect().top;
-    document.documentElement.lang = language.value = code;
+    document.documentElement.lang = code;
+    for (const option of options) {
+      const active = option.lang === code;
+      option.setAttribute('aria-current', String(active));
+      if (active) {
+        current.lang = code;
+        current.className = option.className;
+        current.textContent = option.textContent;
+      }
+    }
     for (const {node, attr, key, english} of fields) {
       const value = titanTranslations[key]?.[code] ?? english;
       if (attr) node.setAttribute(attr, value);
@@ -154,8 +170,24 @@ if (typeof titanTranslations !== 'undefined') {
   let saved;
   try { saved = localStorage.getItem(storageKey); } catch {}
   showLanguage(saved);
-  language.addEventListener('change', () => {
-    showLanguage(language.value);
-    try { localStorage.setItem(storageKey, language.value); } catch {}
+  language.onclick = () => expandLanguages(choices.hidden);
+  for (const option of options) {
+    option.onclick = () => {
+      expandLanguages(false);
+      showLanguage(option.lang);
+      language.focus({preventScroll:true});
+      try { localStorage.setItem(storageKey, option.lang); } catch {}
+    };
+  }
+  function closeOutside(event) {
+    if (!language.parentElement.contains(event.target)) expandLanguages(false);
+  }
+  document.addEventListener('click', closeOutside);
+  document.addEventListener('focusin', closeOutside);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !choices.hidden) {
+      expandLanguages(false);
+      language.focus({preventScroll:true});
+    }
   });
 }
