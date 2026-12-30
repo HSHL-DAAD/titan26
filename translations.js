@@ -397,8 +397,8 @@ const titanTranslations = {
   },
   // The six presentations and two practical exercises form a teaching co
   "79": {
-    "de": "Sechs Vorträge und zwei praktische Übungen bilden eine Lehrsammlung zur vernetzten Mobilität. Die Diagramme zeigen Ergebnisse vereinfachter Modelle für die Lehre. Daraus lässt sich die Leistung eines realen Fahrzeugnetzes nicht vorhersagen.",
-    "pt-BR": "As seis apresentações e os dois exercícios práticos compõem um conjunto de materiais didáticos sobre mobilidade conectada. Os gráficos mostram resultados de modelos simplificados para uso em aula. Eles não permitem prever o desempenho de uma rede veicular real."
+    "de": "Die Lehrmaterialien umfassen sechs Workshop-Präsentationen, zwei ursprüngliche Python-Übungen, ein Modulhandbuch, eine integrierte Fallstudie, Literaturempfehlungen und eine ergänzende Laborübung zur Kommunikationssicherheit. Die folgenden Grafiken zeigen Ergebnisse der ursprünglichen vereinfachten Lehrmodelle. Sie sagen die Leistung eines real eingesetzten Fahrzeugnetzes nicht voraus.",
+    "pt-BR": "O conjunto didático reúne seis apresentações dos workshops, dois exercícios originais em Python, um manual do módulo, um estudo de caso integrado, um guia de leituras recomendadas e um laboratório complementar de segurança da comunicação. Os gráficos abaixo mostram resultados dos modelos didáticos simplificados originais. Eles não predizem o desempenho de uma rede veicular em operação."
   },
   // Bit errors decrease more slowly under Rayleigh fading than in additi
   "80": {
@@ -569,5 +569,133 @@ const titanTranslations = {
   "113": {
     "de": "Nach oben ↑",
     "pt-BR": "Voltar ao topo ↑"
+  },
+  "114": {
+    "de": "PDF herunterladen ↓",
+    "pt-BR": "Baixar PDF ↓"
+  },
+  "115": {
+    "de": "Modulhandbuch",
+    "pt-BR": "Manual do módulo"
+  },
+  "116": {
+    "de": "Lernziele, empfohlener Lernpfad und Zusammenhänge zwischen Netzwerken, Autonomie, Zuverlässigkeit, Sicherheit und Tensormodellierung.",
+    "pt-BR": "Objetivos de aprendizagem, percurso de estudo recomendado e relações entre redes, autonomia, confiabilidade, segurança e modelagem tensorial."
+  },
+  "117": {
+    "de": "PDF herunterladen ↓",
+    "pt-BR": "Baixar PDF ↓"
+  },
+  "118": {
+    "de": "Daten und Code (ZIP) ↓",
+    "pt-BR": "Dados e código (ZIP) ↓"
+  },
+  "119": {
+    "de": "Integrierte Fallstudie",
+    "pt-BR": "Estudo de caso integrado"
+  },
+  "120": {
+    "de": "Zuverlässige und sichere V2X-Kommunikation an einer intelligenten Kreuzung mit Wahrnehmung, reproduzierbaren Daten und optionaler Tensormodellierung.",
+    "pt-BR": "Comunicação V2X confiável e segura em um cruzamento inteligente, com percepção, dados reproduzíveis e modelagem tensorial opcional."
+  },
+  "121": {
+    "de": "PDF herunterladen ↓",
+    "pt-BR": "Baixar PDF ↓"
+  },
+  "122": {
+    "de": "Literaturempfehlungen",
+    "pt-BR": "Leituras recomendadas"
+  },
+  "123": {
+    "de": "Kommentierte Literaturliste zu vernetzter Mobilität, Zuverlässigkeit der Funkkommunikation, Sicherheit, autonomen Systemen und Tensormethoden.",
+    "pt-BR": "Bibliografia comentada sobre mobilidade conectada, confiabilidade da comunicação sem fio, segurança, sistemas autônomos e métodos tensoriais."
+  },
+  "124": {
+    "de": "Ergänzende Lehrmaterialien",
+    "pt-BR": "Materiais didáticos complementares"
+  },
+  "125": {
+    "de": "Laborübung Kommunikationssicherheit — Übung 3",
+    "pt-BR": "Laboratório de segurança da comunicação — Exercício 3"
+  },
+  "126": {
+    "de": "Untersuchen Sie Authentifizierung, Nachrichtenintegrität, Aktualität und Replay-Prüfungen in einer reproduzierbaren Python-Übung. Der Leitfaden enthält Aufgaben und Lösungsvorschläge; das separate ZIP enthält Code, Tests und Beispielergebnisse.",
+    "pt-BR": "Explore autenticação, integridade de mensagens, validade temporal e verificações contra repetição em uma atividade reproduzível em Python. O guia inclui tarefas e soluções; o ZIP separado contém código, testes e resultados de exemplo."
+  },
+  "127": {
+    "de": "Laborleitfaden (PDF) ↗",
+    "pt-BR": "Guia do laboratório (PDF) ↗"
+  },
+  "128": {
+    "de": "Laborpaket (ZIP) ↓",
+    "pt-BR": "Pacote do laboratório (ZIP) ↓"
+  },
+  "129": {
+    "de": "Nachhaltigkeit und Zukunftsperspektiven",
+    "pt-BR": "Sustentabilidade e perspectivas futuras"
+  },
+  "130": {
+    "de": "Die Lehrmaterialien von TITAN’26 sind für die Wiederverwendung in künftigen Lehrveranstaltungen, Workshops und praxisorientierten Lernformaten konzipiert. Aufbauend auf der Zusammenarbeit zwischen HSHL, UnB und UFC soll das Projekt den weiteren akademischen Austausch sowie die mögliche Integration ausgewählter Lehrbausteine in geeignete curriculare Angebote ab 2027 unterstützen. Künftige Aktivitäten hängen von den institutionellen Rahmenbedingungen und der Verfügbarkeit der beteiligten Lehrenden ab.",
+    "pt-BR": "Os materiais didáticos do TITAN’26 foram desenvolvidos para reutilização em futuras disciplinas, workshops e atividades práticas de aprendizagem. Com base na cooperação entre HSHL, UnB e UFC, o projeto busca apoiar a continuidade do intercâmbio acadêmico e a possível integração de componentes didáticos selecionados em ofertas curriculares adequadas a partir de 2027. As atividades futuras dependerão dos arranjos institucionais e da disponibilidade dos docentes participantes."
+  },
+  "131": {
+    "de": "Lehrmaterialien ansehen ↗",
+    "pt-BR": "Consultar materiais didáticos ↗"
+  },
+  "132": {
+    "de": "Ausgewählte Forschungsarbeiten von Mitgliedern des akademischen TITAN’26-Netzwerks ergänzen die Lehrmaterialien. Diese Publikationen und Beiträge stehen thematisch mit dem Projekt in Verbindung; sie sind nicht notwendigerweise durch TITAN’26 geförderte Ergebnisse.",
+    "pt-BR": "Trabalhos científicos selecionados de membros da rede acadêmica TITAN’26 complementam os materiais didáticos. Essas publicações e contribuições estão relacionadas aos temas do projeto, mas não são necessariamente resultados financiados pelo TITAN’26."
+  },
+  "133": {
+    "de": "Thematisch verwandte Publikationen (2026)",
+    "pt-BR": "Publicações relacionadas (2026)"
+  },
+  "134": {
+    "de": "Untersucht robuste hyperchaotische Synchronisation für Kommunikation unter Störeinfluss, relevant für resiliente Kommunikation in vernetzter Mobilität und anderen cyber-physischen Systemen.",
+    "pt-BR": "Investiga sincronização hipercaótica robusta para comunicação sob interferência intencional, relevante para a resiliência da comunicação na mobilidade conectada e em outros sistemas ciberfísicos."
+  },
+  "135": {
+    "de": "Tagungsprogramm ↗",
+    "pt-BR": "Programa da conferência ↗"
+  },
+  "136": {
+    "de": "Untersucht luftgestütztes bistatisches MIMO-Radar für Fahrzeugnetze. Tensorbasierte Signalverarbeitung und räumlich getrennte Antennenarrays unterstützen Erfassung und Lokalisierung.",
+    "pt-BR": "Explora radar MIMO biestático aerotransportado para redes veiculares, utilizando processamento tensorial e arranjos de antenas espacialmente separados para apoiar a detecção e a localização de veículos."
+  },
+  "137": {
+    "de": "Präsentierte Beiträge — Vollbeiträge eingereicht",
+    "pt-BR": "Trabalhos apresentados — artigos completos submetidos"
+  },
+  "138": {
+    "de": "Präsentiert",
+    "pt-BR": "Apresentado"
+  },
+  "139": {
+    "de": "Auf der Konferenz präsentiert; Vollbeitrag eingereicht. Veröffentlichung im Tagungsband noch nicht bestätigt.",
+    "pt-BR": "Apresentado no congresso; artigo completo submetido. Publicação nos anais ainda não confirmada."
+  },
+  "140": {
+    "de": "Konferenzwebsite ↗",
+    "pt-BR": "Site do congresso ↗"
+  },
+  "141": {
+    "de": "Vergleicht Ansätze zur Modellordnungswahl für tensorbasiertes bistatisches MIMO-Radar und untersucht multilineare Vorverarbeitung für Zielzählung und Winkelschätzung.",
+    "pt-BR": "Compara abordagens de seleção da ordem do modelo para radar MIMO biestático baseado em tensores e examina o pré-processamento multilinear para contagem de alvos e estimação angular."
+  },
+  "142": {
+    "de": "Präsentiert",
+    "pt-BR": "Apresentado"
+  },
+  "143": {
+    "de": "Auf der Konferenz präsentiert; Vollbeitrag eingereicht. Veröffentlichung im Tagungsband noch nicht bestätigt.",
+    "pt-BR": "Apresentado no congresso; artigo completo submetido. Publicação nos anais ainda não confirmada."
+  },
+  "144": {
+    "de": "Konferenzwebsite ↗",
+    "pt-BR": "Site do congresso ↗"
+  },
+  "145": {
+    "de": "Bewertet tensorbasierte Winkelschätzung für HAPS-gestütztes Fahrzeugradar und vergleicht Genauigkeit, Schätzlaufzeit und multilineare Rauschunterdrückung.",
+    "pt-BR": "Avalia a estimação angular baseada em tensores para radar veicular com apoio de HAPS, comparando precisão, tempo de execução dos estimadores e redução de ruído multilinear."
   },
 };
